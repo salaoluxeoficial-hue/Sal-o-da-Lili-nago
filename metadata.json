@@ -1,0 +1,6 @@
+{
+  "name": "Salão da Lili",
+  "description": "Sistema de gestão do Salão da Lili com experiência pública, Agenda, Equipe, Financeiro, Estoque, Vitrine e Central Bella IA.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
